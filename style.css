@@ -1,0 +1,36 @@
+body {
+    font-family: 'Quicksand', sans-serif;
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+    color: #0F143A; /* Un color de acento para los títulos */
+}
+
+/* Fondo animado en el Hero */
+.animated-bg {
+    background: radial-gradient(circle at 20% 20%, #495F5D, transparent 40%),
+                radial-gradient(circle at 80% 30%, #60787A, transparent 40%),
+                radial-gradient(circle at 50% 80%, #173430, transparent 40%);
+    background-size: cover;
+    animation: pulse-bg 8s infinite alternate;
+}
+
+@keyframes pulse-bg {
+    0% { transform: scale(1); }
+    100% { transform: scale(1.1); }
+}
+
+/* Animaciones flotantes para imágenes */
+.floating {
+    animation: float 3s ease-in-out infinite;
+}
+
+.floating-slow {
+    animation: float 5s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
