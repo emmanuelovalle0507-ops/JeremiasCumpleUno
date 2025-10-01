@@ -10,6 +10,7 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     
 <style>
     :root {
@@ -21,7 +22,7 @@
     }
     
     body {
-        background-image: url('back2.png');
+        background-image: url('back2.jpg');
         background-size: cover;
         background-position: center;
         background-attachment: fixed;
@@ -216,10 +217,9 @@
 
 </head>
 <body class="min-h-screen relative">
-  <audio id="background-music" loop autoplay>
-    <source src="baby.mp3" type="audio/mpeg">
+  <audio id="background-music" loop preload="auto">
+    <source src="baby2.mp3" type="audio/mpeg">
     Tu navegador no soporta audio.
-</audio>
 </audio>
 
 <section class="min-h-screen hero-pattern flex items-center justify-center relative overflow-hidden">
@@ -231,83 +231,80 @@
     </div>
 
     <div class="container mx-auto px-4 relative z-10 min-h-screen flex items-center justify-center py-12">
-    <div class="text-center w-full max-w-4xl">
-        <div class="mb-8 relative">
-            <div class="relative mx-auto w-56 h-72 md:w-64 md:h-80 floating">
-                <img src="principal.png"
-                    alt="Jeremías sonriendo con ojos brillantes y ropita de bautizo elegante"
-                    class="w-full h-full object-cover rounded-2xl shadow-2xl border-4 border-[#D3C8A8]
-                           transform hover:scale-110 hover:rotate-2 transition-all duration-500">
+        <div class="text-center w-full max-w-4xl">
+            <div class="mb-8 relative">
+                <div class="relative mx-auto w-56 h-72 md:w-64 md:h-80 floating">
+                    <img src="principal.jpg"
+                        alt="Jeremías sonriendo con ojos brillantes y ropita de bautizo elegante"
+                        class="w-full h-full object-cover rounded-2xl shadow-2xl border-4 border-[#D3C8A8]
+                                    transform hover:scale-110 hover:rotate-2 transition-all duration-500">
+                </div>
             </div>
-        </div>
-        
-        <h1 class="text-4xl md:text-6xl lg:text-7xl font-playfair font-bold text-[#F7F3E7] mb-6 text-shadow-lg animate-fade-in-down">
-            ¡Hola, soy <span class="text-white text-shine">Jeremías</span>!
-        </h1>
-        
-        <p class="text-lg md:text-xl lg:text-2xl text-[#D3C8A8] mb-8 font-light max-w-3xl mx-auto leading-relaxed drop-shadow-md font-quicksand animate-fade-in-up">
-            Y quiero invitarte con todo mi corazón a celebrar un día muy especial:
-            <span class="font-medium text-white heart-beat">mi bautizo</span> 🎉
-        </p>
-
-        <script>
-    // Obtiene el elemento de audio
-    const music = document.getElementById('background-music');
-    
-    // Función para intentar reproducir el audio
-    function startMusic() {
-        music.play().catch(error => {
-            // Maneja el error si el navegador bloquea el autoplay
-            console.log("Autoplay bloqueado. La música iniciará con la interacción del usuario.");
-        });
-        // Una vez que el audio intenta reproducirse, se elimina el listener
-        document.removeEventListener('click', startMusic);
-        document.removeEventListener('touchstart', startMusic);
-    }
-
-    // Escucha el primer clic o toque en cualquier parte del documento
-    document.addEventListener('click', startMusic);
-    document.addEventListener('touchstart', startMusic); // Para dispositivos móviles
-</script>
-        
-        <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mt-8 mb-12">
-            <a href="#detalles" class="btn-primary text-white px-6 py-3 md:px-8 md:py-4 rounded-full font-semibold text-base md:text-lg
-                                     shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300">
-                Ver los detalles
-            </a>
             
-            <a href="#galeria" class="border-2 border-white text-white px-6 py-3 md:px-8 md:py-4 rounded-full font-semibold text-base md:text-lg
-                                     hover:bg-white hover:text-[#0F143A] transition-all duration-300
-                                     shadow-lg hover:shadow-xl transform hover:scale-105">
-                Ver mis fotitos
-            </a>
-        </div>
-        
-        <div class="animate-bounce mt-8 cursor-pointer" onclick="document.getElementById('detalles').scrollIntoView({ behavior: 'smooth' });">
-            <div class="relative mx-auto w-12 h-12 bg-[#495F5D]/20 rounded-full flex items-center justify-center backdrop-blur-sm">
-                <svg class="w-6 h-6 text-white drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
-                </svg>
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-playfair font-bold text-[#F7F3E7] mb-6 text-shadow-lg animate-fade-in-down">
+                ¡Hola! Soy <span class="text-white text-shine">Jeremías</span>!
+            </h1>
+            
+            <p class="text-lg md:text-xl lg:text-2xl text-[#D3C8A8] mb-8 font-light max-w-3xl mx-auto leading-relaxed drop-shadow-md font-quicksand animate-fade-in-up">
+                y quiero invitarte a un día súper especial: 
+                <span class="font-medium text-white heart-beat">¡celebrar mi primer cumpleaños y mi bautizo!</span> 🎉
+            </p>
+
+
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mt-8 mb-12">
+    <button id="play-music-btn" 
+            class="border-2 border-white text-white px-6 py-3 md:px-8 md:py-4 rounded-full font-semibold text-base md:text-lg
+                   hover:bg-white hover:text-[#0F143A] transition-all duration-300
+                   shadow-lg hover:shadow-xl transform hover:scale-105 flex items-center gap-2">
+        <i class="fas fa-play"></i> Escuchar Música
+    </button>
+    
+    <a href="#detalles" class="btn-primary text-white px-6 py-3 md:px-8 md:py-4 rounded-full font-semibold text-base md:text-lg
+                               shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300">
+        Ver los detalles
+    </a>
+    
+    <a href="#galeria" class="border-2 border-white text-white px-6 py-3 md:px-8 md:py-4 rounded-full font-semibold text-base md:text-lg
+                               hover:bg-white hover:text-[#0F143A] transition-all duration-300
+                               shadow-lg hover:shadow-xl transform hover:scale-105">
+        Ver mis fotitos
+    </a>
+</div>
+            
+            <div class="animate-bounce mt-8 cursor-pointer" onclick="document.getElementById('detalles').scrollIntoView({ behavior: 'smooth' });">
+                <div class="relative mx-auto w-12 h-12 bg-[#495F5D]/20 rounded-full flex items-center justify-center backdrop-blur-sm">
+                    <svg class="w-6 h-6 text-white drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                    </svg>
+                </div>
+                <p class="text-white text-sm mt-2 opacity-80 font-quicksand">Deslizar para ver más</p>
             </div>
-            <p class="text-white text-sm mt-2 opacity-80 font-quicksand">Deslizar para ver más</p>
         </div>
     </div>
-</div>
 </section>
 
-<script>
-    const playButton = document.getElementById('play-music-btn');
+
+            <script>
     const backgroundMusic = document.getElementById('background-music');
+    const playButton = document.getElementById('play-music-btn');
 
     playButton.addEventListener('click', () => {
-        backgroundMusic.play().then(() => {
-            playButton.style.display = 'none'; // Oculta el botón después de reproducir
-        }).catch(error => {
-            console.log("Error al intentar reproducir el audio: " + error);
-        });
+        // Intenta reproducir el audio cuando se hace clic en el botón
+        backgroundMusic.play()
+            .then(() => {
+                // Éxito: Oculta el botón para que no se pueda volver a presionar
+                playButton.style.display = 'none';
+                console.log("Música iniciada por interacción del usuario.");
+            })
+            .catch(error => {
+                // Maneja el error si la reproducción falla por alguna razón (ej. archivo no encontrado)
+                console.error("Error al intentar reproducir el audio:", error);
+                alert("No se pudo iniciar la música. Revisa si el archivo 'baby2.mp3' está correcto.");
+            });
     });
-</script>
 
+    // Nota: El script anterior (que escuchaba cualquier clic en el documento) se ha eliminado.
+</script>
 
 
 
@@ -396,46 +393,50 @@
     
     <div class="container mx-auto px-6">
         <div class="text-center mb-16 animated-fade-up">
-            <h2 class="text-4xl md:text-5xl font-playfair font-bold text-[#173430] mb-6">
-                Los detalles de mi día especial
-            </h2>
-            <p class="text-xl text-[#60787A] max-w-2xl mx-auto font-quicksand font-light">
-                Te espero para compartir este momento tan importante en mi vida
-            </p>
-        </div>
+    <h2 class="text-4xl md:text-5xl font-playfair font-bold text-[#173430] mb-6">
+        Los detalles de mi día especial
+    </h2>
+    <p class="text-xl text-[#60787A] max-w-2xl mx-auto font-quicksand font-light">
+        Te espero para compartir este momento tan importante en mi vida
+    </p>
+    
+    <p class="text-3xl md:text-4xl font-playfair font-bold text-[#173430] mt-6 mb-4 drop-shadow-md text-shadow-lg heart-beat letter-spacing-wide">
+        8 de Noviembre de 2025
+    </p>
+    </div>
         
         <div class="flex flex-col items-center mb-16 animated-fade-up">
-            <h3 class="text-2xl md:text-3xl font-playfair font-bold text-[#4A0718] mb-8">
-                <i class="fas fa-clock text-[#FB9B45] mr-3"></i>
-                Faltan para mi bautizo:
-            </h3>
-            
-            <div id="countdown-container" class="flex flex-wrap justify-center gap-4 md:gap-8 mb-6">
-                <div class="countdown-box transform transition-all duration-300 hover:scale-110">
-                    <div id="days" class="countdown-number text-[#173430]">00</div>
-                    <div class="countdown-label text-[#60787A]">Días</div>
-                </div>
-                
-                <div class="countdown-box transform transition-all duration-300 hover:scale-110">
-                    <div id="hours" class="countdown-number text-[#173430]">00</div>
-                    <div class="countdown-label text-[#60787A]">Horas</div>
-                </div>
-                
-                <div class="countdown-box transform transition-all duration-300 hover:scale-110">
-                    <div id="minutes" class="countdown-number text-[#173430]">00</div>
-                    <div class="countdown-label text-[#60787A]">Minutos</div>
-                </div>
-                
-                <div class="countdown-box transform transition-all duration-300 hover:scale-110">
-                    <div id="seconds" class="countdown-number text-[#173430]">00</div>
-                    <div class="countdown-label text-[#60787A]">Segundos</div>
-                </div>
-            </div>
-            
-            <p class="text-lg text-[#884D51] italic font-quicksand">
-                ¡No puedo esperar para verte allí!
-            </p>
+    <h3 class="text-2xl md:text-3xl font-playfair font-bold text-[#4A0718] mb-8">
+        <i class="fas fa-clock text-[#FB9B45] mr-3"></i>
+        Faltan para mi bautizo:
+    </h3>
+    
+    <div id="countdown-container" class="flex flex-wrap justify-center gap-4 md:gap-8 mb-6">
+        <div class="countdown-box transform transition-all duration-300 hover:scale-110">
+            <div id="days" class="countdown-number text-[#173430]">00</div>
+            <div class="countdown-label text-[#60787A]">Días</div>
         </div>
+        
+        <div class="countdown-box transform transition-all duration-300 hover:scale-110">
+            <div id="hours" class="countdown-number text-[#173430]">00</div>
+            <div class="countdown-label text-[#60787A]">Horas</div>
+        </div>
+        
+        <div class="countdown-box transform transition-all duration-300 hover:scale-110">
+            <div id="minutes" class="countdown-number text-[#173430]">00</div>
+            <div class="countdown-label text-[#60787A]">Minutos</div>
+        </div>
+        
+        <div class="countdown-box transform transition-all duration-300 hover:scale-110">
+            <div id="seconds" class="countdown-number text-[#173430]">00</div>
+            <div class="countdown-label text-[#60787A]">Segundos</div>
+        </div>
+    </div>
+    
+    <p class="text-lg text-[#884D51] italic font-quicksand">
+        ¡No puedo esperar para verte allí!
+    </p>
+</div>
         
         <div class="flex flex-col items-center max-w-6xl mx-auto mb-16">
     <div class="grid md:grid-cols-2 gap-8 md:gap-16 lg:gap-24">
@@ -537,16 +538,17 @@
             
             <div class="gallery-card group rounded-2xl overflow-hidden shadow-xl animated-fade-up transition-all duration-500 transform hover:scale-105 hover:rotate-2 hover:shadow-2xl" style="animation-delay: 0.6s;">
                 <div class="relative w-full h-80 bg-[#E8E0C9] flex items-center justify-center p-4 rounded-t-2xl border-b-4 border-[#60787A] group-hover:border-[#FB9B45] transition-all duration-300">
-                    <img src="7.jpg" alt="Jeremías con sus padres" class="max-w-full max-h-full object-contain transform transition-transform duration-500 group-hover:scale-105">
+                    <img src="6.jpg" alt="Jeremías con sus padres" class="max-w-full max-h-full object-contain transform transition-transform duration-500 group-hover:scale-105">
                 </div>
                 <div class="p-6 bg-white rounded-b-2xl">
                     <div class="flex flex-col items-center justify-center mb-2">
-                        <p class="text-[#173430] font-playfair text-xl font-semibold text-center mb-2">Dino-bebé</p>
-                        <p class="text-sm text-[#60787A] text-center font-quicksand italic">Tal vez era muy chiquito para rugir, pero con este outfit de dinosaurios me sentía gigante. 🦖💙</p>
+                        <p class="text-[#173430] font-playfair text-xl font-semibold text-center mb-2">¡Hora de probar!</p>
+                        <p class="text-sm text-[#60787A] text-center font-quicksand italic">Este fue mi primer encuentro con la comida… no sé qué me gustó más: el sabor o hacer caras nuevas. 🥑😋</p>
                     </div>
                 </div>
             </div>
-            
+
+
             <div class="gallery-card group rounded-2xl overflow-hidden shadow-xl animated-fade-up transition-all duration-500 transform hover:scale-105 hover:rotate-2 hover:shadow-2xl" style="animation-delay: 0.8s;">
                 <div class="relative w-full h-80 bg-[#E8E0C9] flex items-center justify-center p-4 rounded-t-2xl border-b-4 border-[#60787A] group-hover:border-[#FB9B45] transition-all duration-300">
                     <img src="5.jpg" alt="Jeremías explorando" class="max-w-full max-h-full object-contain transform transition-transform duration-500 group-hover:scale-105">
@@ -561,22 +563,28 @@
             
             <div class="gallery-card group rounded-2xl overflow-hidden shadow-xl animated-fade-up transition-all duration-500 transform hover:scale-105 hover:rotate-2 hover:shadow-2xl" style="animation-delay: 1s;">
                 <div class="relative w-full h-80 bg-[#E8E0C9] flex items-center justify-center p-4 rounded-t-2xl border-b-4 border-[#60787A] group-hover:border-[#FB9B45] transition-all duration-300">
-                    <img src="6.jpg" alt="Preparativos para el bautizo" class="max-w-full max-h-full object-contain transform transition-transform duration-500 group-hover:scale-105">
+                    <img src="7.jpg" alt="Preparativos para el bautizo" class="max-w-full max-h-full object-contain transform transition-transform duration-500 group-hover:scale-105">
                 </div>
                 <div class="p-6 bg-white rounded-b-2xl">
                     <div class="flex flex-col items-center justify-center mb-2">
-                        <p class="text-[#173430] font-playfair text-xl font-semibold text-center mb-2">¡Hora de probar!</p>
-                        <p class="text-sm text-[#60787A] text-center font-quicksand italic">Este fue mi primer encuentro con la comida… no sé qué me gustó más: el sabor o hacer caras nuevas. 🥑😋</p>
+                        <p class="text-[#173430] font-playfair text-xl font-semibold text-center mb-2">Mi lugar favorito</p>
+                        <p class="text-sm text-[#60787A] text-center font-quicksand italic"> Aquí estoy, conociendo el mar… y creo que ya me volví fan de la arena, las olas y el sol. 🌊☀️</p>
                     </div>
                 </div>
             </div>
         </div>
         
-        <div class="text-center mt-16 px-4">
-            <p class="text-lg text-[#60787A] italic max-w-2xl mx-auto font-quicksand">
-                Cada día es una nueva aventura y estoy emocionado por compartir mi bautizo con todos ustedes. ¡Espero verlos allí!
-            </p>
-        </div>
+        <div class="text-center mt-16 px-4 animated-fade-up">
+    <div class="inline-block bg-[#F7F3E7] p-6 rounded-xl border border-[#D3C8A8] shadow-md max-w-lg mx-auto transition-shadow duration-300">
+        <p class="text-xl text-[#4A0718] italic max-w-2xl mx-auto font-playfair leading-relaxed">
+            Será muy especial contar con ustedes ese día.
+        </p>
+        
+        <p class="mt-3 text-sm font-quicksand text-[#173430] opacity-80">
+            — Con amor, la familia de Jeremías
+        </p>
+    </div>
+</div>
     </div>
 </section>
 
@@ -615,14 +623,15 @@
                 Para ayudarnos a organizar mi fiesta, te pido que nos confirmes tu asistencia y el número de personas que vendrán contigo.
             </p>
             
-            <div class="flex flex-col sm:flex-row gap-6 justify-center items-center mb-8">
-                <a href="https://wa.me/5569028334?text=¡Hola!%20Confirmo%20mi%20asistencia%20al%20bautizo%20de%20Jeremías.%20Asistirán%20[numero]%20personas.%20¡Estamos%20muy%20emocionados!"
-                   class="relative overflow-hidden btn-whatsapp bg-[#25D366] hover:bg-[#1DA851] text-white px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 transform hover:scale-105 flex items-center gap-3 shadow-lg">
-                    <i class="fab fa-whatsapp text-xl relative z-10 pulse-whatsapp"></i>
-                    Confirmar por WhatsApp
-                    <span class="absolute top-0 left-0 w-full h-full bg-black opacity-0 group-hover:opacity-10 transition-opacity duration-300"></span>
-                </a>
-            </div>
+           <div class="flex flex-col sm:flex-row gap-6 justify-center items-center mb-8">
+    <a href="https://wa.me/5569028334?text=%C2%A1Hola!%20 %20Confirmo%20mi%20asistencia%20a%20la%20celebraci%C3%B3n%20de%20Jerem%C3%ADas.%20Asistiremos%20%5Bn%C3%BAmero%5D%20personas.%20%C2%A1Estamos%20muy%20emocionados!%20"
+        class="relative overflow-hidden btn-whatsapp bg-[#25D366] hover:bg-[#1DA851] text-white px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 transform hover:scale-105 flex items-center gap-3 shadow-lg"
+        target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp text-xl relative z-10 pulse-whatsapp"></i>
+        Confirmar por WhatsApp
+        <span class="absolute top-0 left-0 w-full h-full bg-black opacity-0 group-hover:opacity-10 transition-opacity duration-300"></span>
+    </a>
+</div>
             
             <p class="text-sm opacity-70 mt-6 max-w-2xl mx-auto font-quicksand font-light text-[#4A0718]">
                 ¡Te esperamos con mucho cariño! Favor de confirmar antes del 1 de Noviembre.
@@ -652,20 +661,10 @@
             Jeremías
         </p>
         
-        <div class="flex justify-center space-x-6 mb-6">
-            <a href="#" class="text-[#4A0718] hover:text-[#FB9B45] transition-colors duration-300 transform hover:scale-125 drop-shadow-md">
-                <i class="fab fa-facebook-f text-2xl"></i>
-            </a>
-            <a href="#" class="text-[#4A0718] hover:text-[#FB9B45] transition-colors duration-300 transform hover:scale-125 drop-shadow-md">
-                <i class="fab fa-instagram text-2xl"></i>
-            </a>
-            <a href="#" class="text-[#4A0718] hover:text-[#FB9B45] transition-colors duration-300 transform hover:scale-125 drop-shadow-md">
-                <i class="fab fa-whatsapp text-2xl"></i>
-            </a>
-        </div>
+        
 
         <p class="text-sm opacity-75 mt-8 font-quicksand text-[#4A0718]">
-            © 2023 - Mi día especial | Invitación de bautizo de Jeremías
+             2025 - Mi día especial | Invitación de bautizo de Jeremías
         </p>
         <p class="text-xs opacity-60 mt-2 font-quicksand text-[#4A0718]">
             Hecho con mucho amor para mis seres queridos.
@@ -710,26 +709,39 @@ function createSparkles() {
 }
 
 // --- Cronómetro para el bautizo ---
-function updateCountdown() {
-    const bautizoDate = new Date('November 15, 2025 11:00:00').getTime();
-    const now = new Date().getTime();
-    const distance = bautizoDate - now;
+    // 1. **CORRECCIÓN:** Se ajusta la fecha al 8 de Noviembre de 2025.
+    // Asumimos que el evento es a las 11:00 AM (11:00:00). Si la hora es otra, ajústala aquí.
+    const bautizoDate = new Date('November 8, 2025 11:00:00').getTime(); 
+    
+    function updateCountdown() {
+        const now = new Date().getTime();
+        const distance = bautizoDate - now;
 
-    if (distance < 0) {
-        document.getElementById('countdown-container').innerHTML = '<p class="text-2xl font-semibold">¡El gran día ha llegado!</p>';
-        return;
+        // Si la distancia es negativa, el evento ya pasó
+        if (distance < 0) {
+            clearInterval(countdownInterval); // Detiene la función
+            document.getElementById('countdown-container').innerHTML = '<p class="text-2xl font-semibold text-[#173430]">¡El gran día ha llegado!</p>';
+            return;
+        }
+
+        // Cálculos
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        // Actualización de los elementos HTML, asegurando siempre 2 dígitos (padStart(2, '0'))
+        document.getElementById('days').innerHTML = days.toString().padStart(2, '0');
+        document.getElementById('hours').innerHTML = hours.toString().padStart(2, '0');
+        document.getElementById('minutes').innerHTML = minutes.toString().padStart(2, '0');
+        document.getElementById('seconds').innerHTML = seconds.toString().padStart(2, '0');
     }
 
-    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
-    const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-    const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-    const seconds = Math.floor((distance % (1000 * 60)) / 1000);
-
-    document.getElementById('days').innerHTML = days.toString().padStart(2, '0');
-    document.getElementById('hours').innerHTML = hours.toString().padStart(2, '0');
-    document.getElementById('minutes').innerHTML = minutes.toString().padStart(2, '0');
-    document.getElementById('seconds').innerHTML = seconds.toString().padStart(2, '0');
-}
+    // 2. **CORRECCIÓN:** Esto inicia la cuenta regresiva y la actualiza cada segundo.
+    const countdownInterval = setInterval(updateCountdown, 1000); 
+    
+    // Ejecutar inmediatamente al cargar para evitar el 'flash' de 00:00:00
+    updateCountdown(); 
 
 // --- Animaciones de entrada (GSAP) ---
 function initAnimations() {
